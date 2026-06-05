@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: chess-review
+Version: 0.1.0
+Summary: Local chess review web app with Stockfish, python-chess, Postgres, and 9Router.
+Requires-Python: >=3.11
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: uvicorn[standard]>=0.30.0
+Requires-Dist: python-chess>=1.999
+Requires-Dist: sqlalchemy>=2.0.0
+Requires-Dist: psycopg[binary]>=3.2.0
+Requires-Dist: pydantic-settings>=2.4.0
+Requires-Dist: httpx>=0.27.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0.0; extra == "dev"

@@ -1,0 +1,17 @@
+pyproject.toml
+backend/app/__init__.py
+backend/app/analyzer.py
+backend/app/coach.py
+backend/app/config.py
+backend/app/db.py
+backend/app/main.py
+backend/app/models.py
+backend/app/openings.py
+backend/app/schemas.py
+backend/app/stockfish.py
+backend/tests/test_openings.py
+chess_review.egg-info/PKG-INFO
+chess_review.egg-info/SOURCES.txt
+chess_review.egg-info/dependency_links.txt
+chess_review.egg-info/requires.txt
+chess_review.egg-info/top_level.txt
